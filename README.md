@@ -32,6 +32,12 @@ where the design is open, the documents say so.
 | [Principles & philosophy](PRINCIPLES.md) | Settled, living |
 | [Architecture design](ARCHITECTURE.md) | Draft — 2026-11-22, living |
 | [The skeleton walk](SKELETON.md) | Approved — 2026-11-23, living |
+| [Hel — security logging and forensics](docs/hel-architecture.md) | Deep dive in progress (2026-09-26) |
+| [Fang structure](docs/fang-architecture.md) | Complete — §§4–14 locked 2026-09-26 |
+| [The Chain contract](docs/chain-architecture.md) | v0.2 (2026-09-26) |
+| [Kernel — IPC](docs/kernel-ipc.md) | Draft v0.1 — consolidation (2026-09-28) |
+| [Kernel — memory model](docs/kernel-memory-model.md) | Complete — §§4–11 locked 2026-09-26 |
+| [Kernel — scheduler](docs/kernel-scheduler.md) | Draft v0.1 (2026-09-26) |
 | [Transport Chain](docs/transport-chain-2026-11-14.md) | Endorsed design |
 | [Repetition Chain — recurring updates test](docs/repetition-chain-updates-test-2026-11-14.md) | Filed test candidate |
 | [AI policy chain](docs/ai-policy-chain-candidate-2026-11-14.md) | Candidate, with 2026-11-20 guardrails addendum |
@@ -46,9 +52,10 @@ where the design is open, the documents say so.
 | [Self-repairing OS — design brief](docs/self-repair-design-brief-2026-10-15.md) | Concept brief |
 | [Project website concept](docs/website-concept-2026-11-18.md) | Concept, held |
 
-**Open, stated openly:** the filesystem design itself, the unified IPC
-chapter, the module boundary contract, and the naming of the SystemAI
-are not settled. They will appear here when they are.
+**Open, stated openly:** the filesystem design itself, the module
+boundary contract, and the naming of the SystemAI are not settled.
+They will appear here when they are. The IPC chapter above is a draft
+consolidation — its open questions are marked in the chapter itself.
 
 ## Principles, in short
 
