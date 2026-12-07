@@ -30,6 +30,7 @@ where the design is open, the documents say so.
 | Document | Status |
 |---|---|
 | [Principles & philosophy](PRINCIPLES.md) | Settled, living |
+| [Organization design](ORGANIZATION.md) | Design sheet |
 | [Architecture design](ARCHITECTURE.md) | Draft — 2026-11-22, living |
 | [The skeleton walk](SKELETON.md) | Approved — 2026-11-23, living |
 | [Hel — security logging and forensics](docs/hel-architecture.md) | Deep dive in progress (2026-09-26) |
